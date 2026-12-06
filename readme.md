@@ -1,5 +1,8 @@
 经互联网检索，发现[ItaloKnox](https://github.com/ItaloKnox/myth)的补丁，遂fork仅做存档使用，Release中的Patch分支即为[ItaloKnox](https://github.com/ItaloKnox/myth)的原补丁。
+
 经进一步检索，发现[Zachary116699](https://github.com/Zachary116699/MYTH_Patch_R18)对中文版本的改进补丁，遂另开分支保存，请认准Patch chs字样的Release。
+
+详细内容可参阅[本人博客](https://mrwei95.github.io/2026/12/06/MYTH-Steam-Edition-patch/)，如有疑问可发送邮件指本人邮箱(以Github Profile的为准)。
 
 
 以下为[ItaloKnox](https://github.com/ItaloKnox/myth)原仓库Readme：
