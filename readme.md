@@ -1,5 +1,8 @@
-从[ItaloKnox](https://github.com/ItaloKnox/myth)克隆，仅做存档用。
-以下为原仓库Readme：
+经互联网检索，发现[ItaloKnox](https://github.com/ItaloKnox/myth)的补丁，遂fork仅做存档使用，Release中的Patch分支即为[ItaloKnox](https://github.com/ItaloKnox/myth)的原补丁。
+经进一步检索，发现[Zachary116699](https://github.com/Zachary116699/MYTH_Patch_R18)对中文版本的改进补丁，遂另开分支保存，请认准Patch chs字样的Release。
+
+
+以下为[ItaloKnox](https://github.com/ItaloKnox/myth)原仓库Readme：
 
 > Due to a hardcoded feature in the game, the +18 resources won't load if you launch the game through Steam. Launching the game through the ``.exe`` will load the patch properly. I'm currently looking for a way of solving this issue.
 
